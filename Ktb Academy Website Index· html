@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+      `;
+    }
+  });
+}
+</script>
+
+<style>
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#f4f6f9}
+header{background:#003366;color:white;padding:20px;text-align:center}
+.container{max-width:1100px;margin:auto;padding:20px}
+.card{background:white;padding:20px;margin-bottom:20px;border-radius:12px;box-shadow:0 4px 12px rgba(0,0,0,0.1)}
+h2{color:#003366}
+button{background:#003366;color:white;border:none;padding:10px 15px;border-radius:6px;cursor:pointer}
+input,select{width:100%;padding:8px;margin:6px 0}
+#dashboard{display:none}
+@media(max-width:768px){.card{padding:15px}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>KTB Academy Digital Dashboard</h1>
+<p>Secure Institutional Management System</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Secure Login</h2>
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+<button onclick="loginUser()">Login</button>
+<button onclick="logoutUser()">Logout</button>
+</div>
+
+<div id="dashboard">
+
+<div class="card">
+<h2>Register Learner</h2>
+<input type="text" id="studentName" placeholder="Learner Name">
+<select id="studentGrade">
+<option>JP</option>
+<option>Grade 4-5</option>
+<option>Grade 6-7</option>
+<option>High School</option>
+</select>
+<button onclick="registerStudent()">Register</button>
+</div>
+
+<div class="card">
+<h2>Update Marks</h2>
+<input type="text" id="markName" placeholder="Learner Name">
+<input type="number" id="maths" placeholder="Maths">
+<input type="number" id="english" placeholder="English">
+<input type="number" id="science" placeholder="Science">
+<button onclick="updateMarks()">Save Marks</button>
+</div>
+
+<div class="card">
+<h2>Payment Tracking</h2>
+<input type="text" id="payName" placeholder="Learner Name">
+<input type="number" id="amount" placeholder="Amount">
+<button onclick="recordPayment()">Record Payment</button>
+</div>
+
+<div class="card">
+<h2>Automatic Report Card</h2>
+<input type="text" id="reportName" placeholder="Learner Name">
+<button onclick="generateReport()">Generate Report</button>
+<div id="reportOutput"></div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
